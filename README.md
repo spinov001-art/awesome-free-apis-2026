@@ -69,6 +69,7 @@ These APIs work with a simple GET request - no signup needed.
 | [DummyJSON](https://dummyjson.com) | Fake e-commerce data | dummyjson.com |
 | [ReqRes](https://reqres.in) | Fake REST API with auth | reqres.in |
 | [Public Holiday](https://date.nager.at) | Public holidays by country | date.nager.at |
+| [MyCryptoSignal](https://api.mycryptosignal.com/api/demo/signals) | Crypto market data + daily direction signals per coin (keyless demo) | api.mycryptosignal.com/api/demo/signals |
 
 ## Weather and Environment
 
