@@ -107,6 +107,7 @@ These APIs work with a simple GET request - no signup needed.
 | [Reddit](https://www.reddit.com/dev/api) | Posts, comments, users | 60 requests/min |
 | [DEV.to](https://developers.forem.com/api) | Dev articles and users | Generous limits |
 | [MediaStack](https://mediastack.com) | Live news from 7,500+ sources | 500 calls/month |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) | Live crypto news ranked by market impact (MCP & RSS) | Free, no key |
 
 ## AI and Machine Learning
 
