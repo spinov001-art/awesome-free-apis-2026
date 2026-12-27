@@ -44,6 +44,7 @@ These APIs work with a simple GET request - no signup needed.
 
 | API | Description | URL |
 |-----|------------|-----|
+| [AI K-Stock Data](https://aikstockdata.com) | Korean stock end-of-day closes (not real-time quotes) and DART disclosures for AI agents; MCP and OpenAPI, no signup | aikstockdata.com |
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com) | Fake REST API for testing | jsonplaceholder.typicode.com |
 | [httpbin](https://httpbin.org) | HTTP request/response testing | httpbin.org |
 | [wttr.in](https://wttr.in) | Weather in plain text | wttr.in/London |
